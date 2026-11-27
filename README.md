@@ -18,7 +18,7 @@ The project uses **Firebase** for backend services and provides separate pages f
 * 🔧 Admin Food Upload
 * 🔥 Firebase integration
 * 📱 Responsive web interface
-* ⚡ Service Worker support
+* ⚡ Service Worker support.  
 
 ## 🛠️ Technologies Used
 
