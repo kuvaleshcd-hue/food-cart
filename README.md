@@ -17,7 +17,7 @@ The project uses **Firebase** for backend services and provides separate pages f
 * 🏨 Browse Hotels/Food Providers
 * 🔧 Admin Food Upload
 * 🔥 Firebase integration
-* 📱 Responsive web interface
+* 📱 Responsive web interface. 
 * ⚡ Service Worker support.  
 
 ## 🛠️ Technologies Used
