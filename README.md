@@ -2,7 +2,7 @@
 
 A simple and user-friendly **Food Cart Web Application** that allows users to browse food items, add items to their cart, place orders, and manage their profiles.
 
-The project uses **Firebase** for backend services and provides separate pages for authentication, food menu, cart management, orders, profile management, and admin functionality.
+The project uses **Firebase** for backend services and provides separate pages for authentication, food menu, cart management, orders, profile management, and admin functionality.  
 
 ## 🚀 Features
 
