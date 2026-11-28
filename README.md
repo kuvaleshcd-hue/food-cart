@@ -37,7 +37,7 @@ The project uses **Firebase** for backend services and provides separate pages f
 ### Other
 
 * Service Worker
-* Git & GitHub
+* Git & GitHub. 
 
 ## 📂 Project Structure
 
