@@ -106,7 +106,7 @@ Create a Firebase project and configure the Firebase credentials in:
 firebase.js
 ```
 
-Add your Firebase configuration according to your project setup.
+Add your Firebase configuration according to your project setup.  
 
 ### 4. Run the Project
 
